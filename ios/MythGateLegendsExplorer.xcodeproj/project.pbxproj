@@ -9,8 +9,19 @@
 /* Begin PBXBuildFile section */
 		0C80B921A6F3F58F76C31292 /* libPods-MythGateLegendsExplorer.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-MythGateLegendsExplorer.a */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		1494A109F1DB441F9CE1E80B /* Montserrat-Black.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 87E68632D6C64B2182B03DFE /* Montserrat-Black.ttf */; };
+		25F1079CE1BE4994B42EE4DB /* Montserrat-ExtraBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 18F648F2700144679C32B93A /* Montserrat-ExtraBold.ttf */; };
+		2E4282EB55C7494D8A70C4C8 /* Montserrat-SemiBold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 20F814AADF2C4C068972F70B /* Montserrat-SemiBold.ttf */; };
+		45F2895F11D1458DBB30640E /* Montserrat-Regular.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 6ED2B6B6E2634FDC9775011F /* Montserrat-Regular.ttf */; };
+		534AD117ABC544398104DA76 /* Montserrat-Bold.ttf in Resources */ = {isa = PBXBuildFile; fileRef = CD927C5855A14B3EA6783189 /* Montserrat-Bold.ttf */; };
+		6D9E7C3AC3BD4D5B835A3FD8 /* Montserrat-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 5E7CA171688046589E79C3A4 /* Montserrat-Medium.ttf */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		9373D295A4D64DDBB98E468C /* Montserrat-Light.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 92CEB69CA2C3458A864041EE /* Montserrat-Light.ttf */; };
+		D15954F22F88E8DA00CC98A9 /* AVKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D15954F12F88E8DA00CC98A9 /* AVKit.framework */; };
+		D15954F42F88E8E000CC98A9 /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D15954F32F88E8E000CC98A9 /* AudioToolbox.framework */; };
+		D15954F62F88E8E700CC98A9 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D15954F52F88E8E700CC98A9 /* AVFoundation.framework */; };
+		D15954F82F88E91000CC98A9 /* u_x2iocib7lr-enthnic-heaven-403535.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = D15954F72F88E91000CC98A9 /* u_x2iocib7lr-enthnic-heaven-403535.mp3 */; };
 		D89AD0DFEB1EDA0005C1F63E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
 /* End PBXBuildFile section */
 
@@ -19,11 +30,22 @@
 		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = MythGateLegendsExplorer/Images.xcassets; sourceTree = "<group>"; };
 		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = MythGateLegendsExplorer/Info.plist; sourceTree = "<group>"; };
 		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = MythGateLegendsExplorer/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		18F648F2700144679C32B93A /* Montserrat-ExtraBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-ExtraBold.ttf"; path = "../assets/f/Montserrat-ExtraBold.ttf"; sourceTree = "<group>"; };
+		20F814AADF2C4C068972F70B /* Montserrat-SemiBold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-SemiBold.ttf"; path = "../assets/f/Montserrat-SemiBold.ttf"; sourceTree = "<group>"; };
 		3B4392A12AC88292D35C810B /* Pods-MythGateLegendsExplorer.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MythGateLegendsExplorer.debug.xcconfig"; path = "Target Support Files/Pods-MythGateLegendsExplorer/Pods-MythGateLegendsExplorer.debug.xcconfig"; sourceTree = "<group>"; };
 		5709B34CF0A7D63546082F79 /* Pods-MythGateLegendsExplorer.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-MythGateLegendsExplorer.release.xcconfig"; path = "Target Support Files/Pods-MythGateLegendsExplorer/Pods-MythGateLegendsExplorer.release.xcconfig"; sourceTree = "<group>"; };
 		5DCACB8F33CDC322A6C60F78 /* libPods-MythGateLegendsExplorer.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-MythGateLegendsExplorer.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		5E7CA171688046589E79C3A4 /* Montserrat-Medium.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Medium.ttf"; path = "../assets/f/Montserrat-Medium.ttf"; sourceTree = "<group>"; };
+		6ED2B6B6E2634FDC9775011F /* Montserrat-Regular.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Regular.ttf"; path = "../assets/f/Montserrat-Regular.ttf"; sourceTree = "<group>"; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = MythGateLegendsExplorer/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = MythGateLegendsExplorer/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		87E68632D6C64B2182B03DFE /* Montserrat-Black.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Black.ttf"; path = "../assets/f/Montserrat-Black.ttf"; sourceTree = "<group>"; };
+		92CEB69CA2C3458A864041EE /* Montserrat-Light.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Light.ttf"; path = "../assets/f/Montserrat-Light.ttf"; sourceTree = "<group>"; };
+		CD927C5855A14B3EA6783189 /* Montserrat-Bold.ttf */ = {isa = PBXFileReference; explicitFileType = undefined; fileEncoding = 9; includeInIndex = 0; lastKnownFileType = unknown; name = "Montserrat-Bold.ttf"; path = "../assets/f/Montserrat-Bold.ttf"; sourceTree = "<group>"; };
+		D15954F12F88E8DA00CC98A9 /* AVKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVKit.framework; path = System/Library/Frameworks/AVKit.framework; sourceTree = SDKROOT; };
+		D15954F32F88E8E000CC98A9 /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = System/Library/Frameworks/AudioToolbox.framework; sourceTree = SDKROOT; };
+		D15954F52F88E8E700CC98A9 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		D15954F72F88E91000CC98A9 /* u_x2iocib7lr-enthnic-heaven-403535.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = "u_x2iocib7lr-enthnic-heaven-403535.mp3"; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
@@ -32,6 +54,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D15954F62F88E8E700CC98A9 /* AVFoundation.framework in Frameworks */,
+				D15954F42F88E8E000CC98A9 /* AudioToolbox.framework in Frameworks */,
+				D15954F22F88E8DA00CC98A9 /* AVKit.framework in Frameworks */,
 				0C80B921A6F3F58F76C31292 /* libPods-MythGateLegendsExplorer.a in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -54,10 +79,27 @@
 		2D16E6871FA4F8E400B85C8A /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
+				D15954F52F88E8E700CC98A9 /* AVFoundation.framework */,
+				D15954F32F88E8E000CC98A9 /* AudioToolbox.framework */,
+				D15954F12F88E8DA00CC98A9 /* AVKit.framework */,
 				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
 				5DCACB8F33CDC322A6C60F78 /* libPods-MythGateLegendsExplorer.a */,
 			);
 			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		58A8AACED1B7410A962EE2C0 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				5E7CA171688046589E79C3A4 /* Montserrat-Medium.ttf */,
+				92CEB69CA2C3458A864041EE /* Montserrat-Light.ttf */,
+				CD927C5855A14B3EA6783189 /* Montserrat-Bold.ttf */,
+				20F814AADF2C4C068972F70B /* Montserrat-SemiBold.ttf */,
+				18F648F2700144679C32B93A /* Montserrat-ExtraBold.ttf */,
+				87E68632D6C64B2182B03DFE /* Montserrat-Black.ttf */,
+				6ED2B6B6E2634FDC9775011F /* Montserrat-Regular.ttf */,
+			);
+			name = Resources;
 			sourceTree = "<group>";
 		};
 		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
@@ -75,6 +117,8 @@
 				83CBBA001A601CBA00E9B192 /* Products */,
 				2D16E6871FA4F8E400B85C8A /* Frameworks */,
 				BBD78D7AC51CEA395F1C20DB /* Pods */,
+				D15954F72F88E91000CC98A9 /* u_x2iocib7lr-enthnic-heaven-403535.mp3 */,
+				58A8AACED1B7410A962EE2C0 /* Resources */,
 			);
 			indentWidth = 2;
 			sourceTree = "<group>";
@@ -158,9 +202,17 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D15954F82F88E91000CC98A9 /* u_x2iocib7lr-enthnic-heaven-403535.mp3 in Resources */,
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
 				D89AD0DFEB1EDA0005C1F63E /* PrivacyInfo.xcprivacy in Resources */,
+				6D9E7C3AC3BD4D5B835A3FD8 /* Montserrat-Medium.ttf in Resources */,
+				9373D295A4D64DDBB98E468C /* Montserrat-Light.ttf in Resources */,
+				534AD117ABC544398104DA76 /* Montserrat-Bold.ttf in Resources */,
+				2E4282EB55C7494D8A70C4C8 /* Montserrat-SemiBold.ttf in Resources */,
+				25F1079CE1BE4994B42EE4DB /* Montserrat-ExtraBold.ttf in Resources */,
+				1494A109F1DB441F9CE1E80B /* Montserrat-Black.ttf in Resources */,
+				45F2895F11D1458DBB30640E /* Montserrat-Regular.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -191,9 +243,13 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-MythGateLegendsExplorer/Pods-MythGateLegendsExplorer-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
+			inputPaths = (
+			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-MythGateLegendsExplorer/Pods-MythGateLegendsExplorer-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -230,9 +286,13 @@
 			inputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-MythGateLegendsExplorer/Pods-MythGateLegendsExplorer-resources-${CONFIGURATION}-input-files.xcfilelist",
 			);
+			inputPaths = (
+			);
 			name = "[CP] Copy Pods Resources";
 			outputFileListPaths = (
 				"${PODS_ROOT}/Target Support Files/Pods-MythGateLegendsExplorer/Pods-MythGateLegendsExplorer-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -273,7 +333,7 @@
 					"-ObjC",
 					"-lc++",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.dfmdlmm.riyythw;
 				PRODUCT_NAME = MythGateLegendsExplorer;
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
@@ -300,7 +360,7 @@
 					"-ObjC",
 					"-lc++",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_BUNDLE_IDENTIFIER = com.dfmdlmm.riyythw;
 				PRODUCT_NAME = MythGateLegendsExplorer;
 				SWIFT_VERSION = 5.0;
 				VERSIONING_SYSTEM = "apple-generic";
@@ -376,10 +436,7 @@
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
 				);
-				OTHER_LDFLAGS = (
-					"$(inherited)",
-					" ",
-				);
+				OTHER_LDFLAGS = "$(inherited)  ";
 				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
@@ -448,10 +505,7 @@
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
 				);
-				OTHER_LDFLAGS = (
-					"$(inherited)",
-					" ",
-				);
+				OTHER_LDFLAGS = "$(inherited)  ";
 				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
 				USE_HERMES = true;
