@@ -65,7 +65,7 @@ const Mythhlgndsexplreronb = () => {
         showsVerticalScrollIndicator={false}>
         <View style={styles.mthhlgndsexplreronbContent}>
           <LinearGradient
-            colors={['#30101D', '#5D234C']}
+            colors={['rgb(45, 2, 19)', 'rgb(130, 25, 99)']}
             style={{
               width: '100%',
             }}>

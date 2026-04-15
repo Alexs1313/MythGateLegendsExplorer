@@ -841,7 +841,7 @@ const Mythhlgndsexplregmm = () => {
       </Text>
 
       <LinearGradient
-        colors={['#79409E', '#2B1738']}
+        colors={['rgb(45, 2, 19)', 'rgb(130, 25, 99)']}
         style={styles.mthhlgndsexplrRuleCard}>
         <View style={styles.mthhlgndsexplrCardPad}>
           <Text style={styles.mthhlgndsexplrRuleText}>
@@ -937,7 +937,7 @@ const Mythhlgndsexplregmm = () => {
             <MthhlgndsexplrTopPill title="Game" />
             <View style={styles.mthhlgndsexplrOverCenter}>
               <LinearGradient
-                colors={['#79409E', '#2B1738']}
+                colors={['rgb(45, 2, 19)', 'rgb(130, 25, 99)']}
                 style={styles.mthhlgndsexplrOverCard}>
                 <View style={styles.mthhlgndsexplrCardPad}>
                   <Text style={styles.mthhlgndsexplrOverTitle}>Game Over</Text>

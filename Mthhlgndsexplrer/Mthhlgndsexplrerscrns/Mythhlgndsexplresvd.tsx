@@ -185,7 +185,7 @@ const Mythhlgndsexplresvd = () => {
                 {mthhlgndsexplrSavedArticles.map(item => (
                   <LinearGradient
                     key={item.id}
-                    colors={['#79409E', '#2B1738']}
+                    colors={['rgb(45, 2, 19)', 'rgb(130, 25, 99)']}
                     start={{x: 0, y: 0}}
                     end={{x: 1, y: 0}}
                     style={styles.mthhlgndsexplrListCard}>

@@ -7,50 +7,56 @@ import React, {useEffect} from 'react';
 import {useNavigation} from '@react-navigation/native';
 
 const mythhlgndsexplrerLoaderHTML = `
-  <!DOCTYPE html>
-    <html>
-      <head>
-        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-        <style>
-          body {
-            margin: 0;
-            padding: 0;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            background: transparent;
-          }
+ <!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
 
-          .loader-pulse {
-            width: 64px;
-            height: 64px;
-            border-radius: 50%;
-            background: #8f44fd;
-            animation: load-pulse 0.85s infinite linear;
-          }
+  .spinner {
+    background-image: linear-gradient(rgb(186, 66, 255) 35%, rgb(0, 225, 255));
+    width: 100px;
+    height: 100px;
+    animation: spinning 1.7s linear infinite;
+    border-radius: 50%;
+    filter: blur(1px);
+    box-shadow: 0px -5px 20px 0px rgb(186, 66, 255),
+                0px 5px 20px 0px rgb(0, 225, 255);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
 
-          @keyframes load-pulse {
-            0% {
-              transform: scale(0.15);
-              opacity: 0;
-            }
+  .spinner-inner {
+    background-color: rgb(36, 36, 36);
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    filter: blur(10px);
+  }
 
-            50% {
-              opacity: 1;
-            }
-
-            100% {
-              transform: scale(1);
-              opacity: 0;
-            }
-          }
-        </style>
-      </head>
-      <body>
-        <div class="loader-pulse"></div>
-      </body>
-    </html>
+  @keyframes spinning {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="spinner">
+    <div class="spinner-inner"></div>
+  </div>
+</body>
+</html>
 `;
 
 const Mthhlgndsexplrerlder = () => {
@@ -97,11 +103,7 @@ const styles = StyleSheet.create({
   mythhlgndsexplrerWebviewDock: {
     alignItems: 'center',
     flex: 1,
-    position: 'absolute',
-    bottom: 0,
-    left: 0,
-    right: 0,
-    paddingBottom: 20,
+    justifyContent: 'center',
   },
   mythhlgndsexplrerWebview: {
     backgroundColor: 'transparent',

@@ -20,7 +20,7 @@ import {useFocusEffect} from '@react-navigation/native';
 type MthhlgndsexplrLeaderTab = 'quiz' | 'game';
 type MthhlgndsexplrLeaderQuizSubtab = 'endless' | 'timed';
 
-const mthhlgndsexplrBg = require('../../assets/i/mythhlgndsbg.png');
+const mthhlgndsexplrBg = require('../../assets/i/mythhlgndselay.png');
 const mthhlgndsexplrHeroQuizEmptyEndless = require('../../assets/i/mythhlgndsempemptq.png');
 const mthhlgndsexplrHeroQuizEmptyTimed = require('../../assets/i/mythhlgndsetmd.png');
 const mthhlgndsexplrHeroGameEmpty = require('../../assets/i/mythhlgndsemptg.png');
@@ -155,7 +155,6 @@ const Mythhlgndsexplrleadr = () => {
   return (
     <ImageBackground
       source={mthhlgndsexplrBg}
-      blurRadius={14}
       resizeMode="cover"
       style={styles.mthhlgndsexplrScreen}>
       <ScrollView

@@ -26,7 +26,7 @@ import {
 } from '../Mthhlgndsexplrdata/mthhlgndsexplrArticles';
 import {useFocusEffect, useNavigation} from '@react-navigation/native';
 
-const mthhlgndsexplrBg = require('../../assets/i/mythhlgndsbg.png');
+const mthhlgndsexplrBg = require('../../assets/i/mythhlgndselay.png');
 
 const MthhlgndsexplrPillButton = ({
   title,
@@ -199,7 +199,11 @@ const Mythhlgndsexplrarticls = () => {
 
   return (
     <ImageBackground
-      source={mthhlgndsexplrBg}
+      source={
+        mthhlgndsexplrOpenArticle
+          ? require('../../assets/i/mythhlgndsbg.png')
+          : mthhlgndsexplrBg
+      }
       resizeMode="cover"
       style={styles.mthhlgndsexplrScreen}>
       <ScrollView
@@ -326,7 +330,7 @@ const Mythhlgndsexplrarticls = () => {
                 return (
                   <LinearGradient
                     key={mthhlgndsexplrItem.id}
-                    colors={['#79409E', '#2B1738']}
+                    colors={['rgb(45, 2, 19)', 'rgb(130, 25, 99)']}
                     start={{x: 0, y: 0}}
                     end={{x: 1, y: 0}}
                     style={styles.mthhlgndsexplrListCard}>

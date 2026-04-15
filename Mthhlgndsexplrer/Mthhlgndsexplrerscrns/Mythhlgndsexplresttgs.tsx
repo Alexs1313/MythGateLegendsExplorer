@@ -24,7 +24,7 @@ import {
 } from 'react-native';
 import {useMthhlgndsexplrStore} from '../Mthhlgndsexplrestor/mthhlgndsexplcntxt';
 
-const mthhlgndsexplrBg = require('../../assets/i/mythhlgndsbg.png');
+const mthhlgndsexplrBg = require('../../assets/i/mythhlgndselay.png');
 
 const MTHHLGNDS_EXPLR_LEADER_QUIZ_ENDLESS_KEY =
   'mthhlgndsexplr.leader.quiz.endless.v1';
@@ -83,7 +83,7 @@ const MthhlgndsexplrConfirmModal = ({
       )}
 
       <LinearGradient
-        colors={['#79409E', '#2B1738']}
+        colors={['rgb(45, 2, 19)', 'rgb(130, 25, 99)']}
         start={{x: 0, y: 0}}
         end={{x: 1, y: 0}}
         style={styles.mthhlgndsexplrModalCard}>
@@ -358,7 +358,7 @@ const styles = StyleSheet.create({
     width: '100%',
     marginTop: 22,
     borderRadius: 18,
-    backgroundColor: '#1F183F',
+    backgroundColor: 'rgba(31, 24, 63, 1)',
     padding: 18,
     borderWidth: 1,
     borderColor: 'rgba(255,255,255,0.12)',

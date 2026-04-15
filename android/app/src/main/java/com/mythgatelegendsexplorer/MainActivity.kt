@@ -1,4 +1,4 @@
-package com.mythgatelegendsexplorer
+package com.legends.gate.myth.guide
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate

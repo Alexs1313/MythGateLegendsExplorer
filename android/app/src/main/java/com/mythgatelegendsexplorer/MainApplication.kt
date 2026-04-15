@@ -1,4 +1,4 @@
-package com.mythgatelegendsexplorer
+package com.legends.gate.myth.guide
 
 import android.app.Application
 import com.facebook.react.PackageList
