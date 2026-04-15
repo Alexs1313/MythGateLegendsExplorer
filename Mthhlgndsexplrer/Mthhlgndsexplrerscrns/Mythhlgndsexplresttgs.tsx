@@ -221,23 +221,25 @@ const Mythhlgndsexplresttgs = () => {
               width: '100%',
             }}>
             <View style={styles.mthhlgndsexplrCard}>
-              <View style={styles.mthhlgndsexplrRow}>
-                <Text style={styles.mthhlgndsexplrRowLabel}>Music</Text>
-                <TouchableOpacity
-                  onPress={() =>
-                    mthhlgndsexplrToggleBackgroundMusic(
-                      !mthhlgndsexplrBackgroundMusic,
-                    )
-                  }>
-                  <Image
-                    source={
-                      mthhlgndsexplrBackgroundMusic
-                        ? require('../../assets/i/mythhlgndtogon.png')
-                        : require('../../assets/i/mythhlgndtogoff.png')
-                    }
-                  />
-                </TouchableOpacity>
-              </View>
+              {Platform.OS === 'ios' && (
+                <View style={styles.mthhlgndsexplrRow}>
+                  <Text style={styles.mthhlgndsexplrRowLabel}>Music</Text>
+                  <TouchableOpacity
+                    onPress={() =>
+                      mthhlgndsexplrToggleBackgroundMusic(
+                        !mthhlgndsexplrBackgroundMusic,
+                      )
+                    }>
+                    <Image
+                      source={
+                        mthhlgndsexplrBackgroundMusic
+                          ? require('../../assets/i/mythhlgndtogon.png')
+                          : require('../../assets/i/mythhlgndtogoff.png')
+                      }
+                    />
+                  </TouchableOpacity>
+                </View>
+              )}
               <View style={styles.mthhlgndsexplrRow}>
                 <Text style={styles.mthhlgndsexplrRowLabel}>Vibration</Text>
                 <TouchableOpacity
@@ -269,10 +271,12 @@ const Mythhlgndsexplresttgs = () => {
                 <Image source={require('../../assets/i/mythhlgndtclear.png')} />
               </Pressable>
 
-              <MthhlgndsexplrPrimaryButton
-                title="Share App"
-                onPress={mthhlgndsexplrShareApp}
-              />
+              {Platform.OS === 'ios' && (
+                <MthhlgndsexplrPrimaryButton
+                  title="Share App"
+                  onPress={mthhlgndsexplrShareApp}
+                />
+              )}
             </View>
           </View>
 

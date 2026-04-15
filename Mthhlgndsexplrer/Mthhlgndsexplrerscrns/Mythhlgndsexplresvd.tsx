@@ -8,6 +8,7 @@ import React, {useMemo, useState} from 'react';
 import {
   Image,
   ImageBackground,
+  Platform,
   Pressable,
   ScrollView,
   Share,
@@ -294,7 +295,8 @@ const styles = StyleSheet.create({
 
   mthhlgndsexplrPrimaryBtn: {
     backgroundColor: '#6A5ACD',
-    width: 196,
+    minWidth: 196,
+    paddingHorizontal: 8,
     height: 34,
     borderRadius: 14,
     alignItems: 'center',
@@ -325,7 +327,7 @@ const styles = StyleSheet.create({
   mthhlgndsexplrListWrap: {
     flex: 1,
     paddingTop: 60,
-    paddingHorizontal: 24,
+    paddingHorizontal: 14,
   },
   mthhlgndsexplrListContent: {
     marginTop: 16,
@@ -347,14 +349,14 @@ const styles = StyleSheet.create({
     flex: 1,
     alignItems: 'center',
     justifyContent: 'center',
-    gap: 14,
+    gap: 12,
   },
   mthhlgndsexplrListCardTitle: {
     color: '#fff',
     fontSize: 16,
     fontFamily: 'Montserrat-Bold',
     textAlign: 'center',
-    width: '92%',
+    width: Platform.OS === 'ios' ? '80%' : '80%',
   },
   mthhlgndsexplrListCardActions: {
     flexDirection: 'row',

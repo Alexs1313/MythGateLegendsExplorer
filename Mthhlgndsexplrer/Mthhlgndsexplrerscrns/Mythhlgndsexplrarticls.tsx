@@ -9,6 +9,7 @@ import React, {useCallback, useEffect, useMemo, useState} from 'react';
 import {
   Image,
   ImageBackground,
+  Platform,
   Pressable,
   ScrollView,
   Share,
@@ -485,7 +486,7 @@ const styles = StyleSheet.create({
     fontSize: 16,
     fontFamily: 'Montserrat-Bold',
     textAlign: 'center',
-    width: '80%',
+    width: Platform.OS === 'ios' ? '80%' : '40%',
   },
   mthhlgndsexplrListCardActions: {
     flexDirection: 'row',
